@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(https://static.vecteezy.com/system/resources/thumbnails/053/052/117/small_2x/hourglass-on-sandy-beach-at-sunset-free-photo.jpeg) center/cover no-repeat;
+}
+
+.clock-box {
+    width: min(92%, 520px);
+    padding: 28px 34px;
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(1px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #b8dce8;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+#clock {
+    font-size: clamp(2.2rem, 7vw, 3.6rem);
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 3px;
+}
